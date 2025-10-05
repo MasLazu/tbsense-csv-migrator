@@ -1,0 +1,6 @@
+.env
+*.log
+tbsense-csv-migrator
+tbsense-seeder
+dist/
+build/

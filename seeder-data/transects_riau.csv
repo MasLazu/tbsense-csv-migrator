@@ -1,0 +1,813 @@
+﻿SpeciesID,SpeciesNotes,PlantationCode,WeatherCond,AirTemp,Date,TimeSeenCaught,Microhabitat,Flying,Resting,Sunning,Interacting,Nectaring,FloweringPlantID
+Eurema hecabe,NA,KM-FM-6,Sunny,31,06/04/2022,10:45,Understory,3,0,0,0,0,NA
+Leptosia nina,NA,KM-FM-6,Sunny,31,06/04/2022,10:54,Understory,2,0,0,0,0,NA
+Elymnias hypermestra,NA,KM-FM-6,Sunny,31,06/04/2022,10:56,Understory,0,1,0,0,0,NA
+Hypolimnas bolina,NA,KM-FM-6,Sunny,31,06/04/2022,11:06,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31,06/04/2022,11:20,Fern,0,3,0,0,0,NA
+Amanthusia phidippus,NA,KM-FM-6,Sunny,31,06/04/2022,11:23,Fern,1,0,0,0,0,NA
+Leptosia nina,NA,KM-FM-6,Sunny,31,06/04/2022,11:33,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,KM-FM-6,Sunny,31,06/04/2022,11:50,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31,06/04/2022,11:51,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31,06/04/2022,11:52,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-6,Sunny,31,06/04/2022,11:53,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,KM-FM-6,Sunny,31,06/04/2022,11:54,Palm Frond Cut,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31,06/04/2022,11:56,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31,06/04/2022,11:56,Fern,0,1,0,0,0,NA
+Leptosia nina,NA,KM-FM-6,Sunny,31,06/04/2022,11:58,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,KM-FM-6,Sunny,31,06/04/2022,12:00,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-6,Sunny,31,06/04/2022,12:03,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-6,Sunny,31,06/04/2022,12:05,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31,06/04/2022,12:08,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,KM-FM-6,Sunny,31.5,07/04/2022,10:14,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31.5,07/04/2022,10:16,Fern,0,1,0,0,0,NA
+Leptosia nina,NA,KM-FM-6,Sunny,31.5,07/04/2022,10:22,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KM-FM-6,Sunny,31.5,07/04/2022,10:23,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31.5,07/04/2022,10:23,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:37,Over Understory,0,0,0,2,0,NA
+Aphias libythea,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:40,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:45,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:46,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:48,Understory,3,0,0,0,0,NA
+Neptis leucoporos cresina,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:49,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:51,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:52,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:54,Fern,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:55,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:56,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:58,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-6,Sunny,31.5,07/04/2022,11:59,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:01,Fern,0,1,0,0,0,NA
+Neptis hylas papaja,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:13,Fern,1,0,0,0,0,NA
+Nephila pilipes,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:15,Fern,0,1,0,0,0,NA
+Amanthusia phidippus,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:17,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:18,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:19,Fern,2,0,0,0,0,NA
+Opadometa sp.,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:20,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:21,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:23,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:25,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:26,Fern,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.3,06/04/2022,13:28,Fern,1,0,0,0,0,NA
+Tetragnathid sp.,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:40,Understory,0,2,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:41,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:43,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:45,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:47,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:49,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:53,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.1,07/04/2022,13:56,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:01,Fern,1,0,0,0,0,NA
+Nephila pilipes,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:04,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:09,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:10,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:11,Understory,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:12,Palm Frond Cut,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:15,Understory,0,0,0,0,1,Ageratum conyzoides
+Cosmolestes picticeps,NA,KM-FM-5,Sunny,32.1,07/04/2022,14:17,Fern,0,1,0,0,0,NA
+Leptosia nina,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:12,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:13,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:15,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:16,Fern,1,0,0,0,0,NA
+Sycanus dichotomus,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:18,Fern,0,1,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:20,Understory,1,0,0,0,0,NA
+Sycanus dichotomus,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:20,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:24,Fern,1,0,0,0,0,NA
+Nephila pilipes,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:25,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:26,Fern,0,1,0,0,0,NA
+Sycanus dichotomus,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:28,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:30,Fern,0,1,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:31,Over Fern,1,0,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:32,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:33,Palm Tree,0,1,0,0,0,NA
+Sycanus dichotomus,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:40,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:41,Understory,1,0,0,0,0,NA
+Sycanus dichotomus,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:41,Fern,0,1,0,0,0,NA
+Aphias libythea,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:46,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Sunny,32.9,08/04/2022,10:46,Over Fern,1,0,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:16,Over Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:16,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:18,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:20,Understory,0,2,0,0,0,NA
+Cosmolestes picticeps,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:23,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:24,Understory,1,1,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:25,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:28,Fern,1,0,0,0,0,NA
+Hypolimnas bolina,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:30,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:32,Fern,0,0,0,2,0,NA
+Gasteracantha sp.,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:40,Fern,0,1,0,0,0,NA
+Sycanus dichotomus,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:41,Fern,1,0,0,0,0,NA
+Eurema hecabe,NA,KB-NM-6,Cloudy,28.2,09/04/2022,10:42,Over Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,SM-NM-7,Sunny,32,08/04/2022,13:23,Understory,2,0,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,32,08/04/2022,13:24,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,32,08/04/2022,13:25,Palm Tree,0,1,0,0,0,NA
+Yphtima baldus,NA,SM-NM-7,Sunny,32,08/04/2022,13:30,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,32,08/04/2022,13:31,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,32,08/04/2022,13:33,Palm Tree,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SM-NM-7,Sunny,32,08/04/2022,13:33,Palm Tree,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,32,08/04/2022,13:34,Palm Tree,0,1,0,0,0,NA
+Gasteracantha sp.,NA,SM-NM-7,Sunny,32,08/04/2022,13:36,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,SM-NM-7,Sunny,32,08/04/2022,13:38,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,SM-NM-7,Sunny,32,08/04/2022,13:41,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,32,08/04/2022,13:44,Palm Tree,0,1,0,0,0,NA
+Yphtima baldus,NA,SM-NM-7,Sunny,32,08/04/2022,13:44,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,32,08/04/2022,13:46,Palm Tree,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:24,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:25,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:26,Fern,0,1,0,0,0,NA
+Hypolimnas bolina,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:27,Fern,1,0,0,0,0,NA
+Amanthusia phidippus,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:29,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:31,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:33,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:35,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:36,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:38,Palm Tree,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:40,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:42,Palm Frond,0,1,0,0,0,NA
+Eurema hecabe,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:49,Palm Frond,1,0,0,0,0,NA
+Tetragnathid sp.,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:50,Palm Frond,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SM-NM-7,Sunny,31.7,09/04/2022,13:50,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:03,Fern,1,0,0,0,0,NA
+Sycanus dichotomus,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:04,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:07,Palm Frond,0,1,0,0,0,NA
+Sycanus dichotomus,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:10,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:16,Fern,0,2,0,0,0,NA
+Leptosia nina,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:19,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:19,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:19,Palm Frond,0,1,0,0,0,NA
+Sycanus dichotomus,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:20,Over Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:25,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:25,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:26,Palm Frond,0,2,0,0,0,NA
+Gasteracantha sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:30,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:32,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:36,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:37,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:37,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:38,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:38,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:39,Palm Frond,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,TM-NM-1,Sunny,29.8,13/04/2022,10:41,Fern,0,1,0,0,0,NA
+Mycalesis perseoides,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:23,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:25,Understory,2,0,0,0,0,NA
+Elymnias hypermestra,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:26,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:26,Palm Frond ,0,1,0,0,0,NA
+Leptosia nina,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:27,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:28,Palm Frond ,0,1,0,0,0,NA
+Opadometa sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:28,Palm Frond,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:30,Palm Frond,0,1,0,0,0,NA
+Yphtima baldus,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:31,Palm Frond ,0,1,0,0,0,NA
+Sycanus dichotomus,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:32,Fern,0,1,0,0,0,NA
+Sycanus dichotomus,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:33,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:36,Fern,0,1,0,0,0,NA
+Sycanus dichotomus,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:37,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:37,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:40,Understory,0,2,0,0,0,NA
+Sycanus dichotomus,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:40,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:41,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:43,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:43,Palm Frond,0,0,0,2,0,NA
+Tetragnathid sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:45,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:45,Fern,0,1,0,0,0,NA
+Yphtima baldus,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:46,Fern,1,0,0,0,0,NA
+Eurema hecabe,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:46,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:47,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:49,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,TM-NM-1,Sunny,29.9,14/04/2022,10:53,Fern,1,0,0,0,0,NA
+Aphias libythea,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:01,Understory,0,1,0,0,0,NA
+Leptosia nina,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:02,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:04,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:05,Understory,2,0,0,0,0,NA
+Tetragnathid sp.,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:07,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:08,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:14,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:15,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:18,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:19,Fern,1,0,0,0,0,NA
+Nephila pilipes,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:20,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:20,Fern,0,1,0,0,0,NA
+Gasteracantha sp.,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:24,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:24,Understory,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:26,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:26,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:27,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:29,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:30,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:34,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:34,Understory,0,1,0,0,0,NA
+Ancistroides nigrita,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:39,Understory,1,0,0,0,0,NA
+Mycalesis sp.,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:45,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:46,Palm Frond,0,1,0,0,0,NA
+Elymnias hypermestra,NA,SB-SW-8,Overcast,28.3,15/04/2022,10:47,Understory,1,0,0,0,0,NA
+Doleschallia bisaltide,NA,SB-SW-8,Sunny,30,16/04/2022,10:19,Understory,2,0,0,0,0,NA
+Rapala manea,NA,SB-SW-8,Sunny,30,16/04/2022,10:25,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,SB-SW-8,Sunny,30,16/04/2022,10:25,Understory,1,0,0,0,0,NA
+Danaus melanippus,NA,SB-SW-8,Sunny,30,16/04/2022,10:29,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,SB-SW-8,Sunny,30,16/04/2022,10:31,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,SB-SW-8,Sunny,30,16/04/2022,10:33,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Sunny,30,16/04/2022,10:34,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,SB-SW-8,Sunny,30,16/04/2022,10:35,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Sunny,30,16/04/2022,10:36,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,SB-SW-8,Sunny,30,16/04/2022,10:38,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,SB-SW-8,Sunny,30,16/04/2022,10:39,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,SB-SW-8,Sunny,30,16/04/2022,10:40,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,SB-SW-8,Sunny,30,16/04/2022,10:46,Understory,2,0,0,0,0,NA
+Nephila pilipes,NA,SB-SW-8,Sunny,30,16/04/2022,10:46,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Sunny,30,16/04/2022,10:48,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,SB-SW-8,Sunny,30,16/04/2022,10:49,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SB-SW-8,Sunny,30,16/04/2022,10:50,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,SB-SW-8,Sunny,30,16/04/2022,10:51,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,SB-SW-8,Sunny,30,16/04/2022,10:52,Fern,1,0,0,0,0,NA
+Eurema hecabe,NA,SB-SW-8,Sunny,30,16/04/2022,10:54,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,SB-SW-8,Sunny,30,16/04/2022,10:55,Understory,0,2,0,0,0,NA
+Aphias libythea,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:08,Understory,1,0,0,0,0,NA
+Hypolimnas bolina,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:11,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:12,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:15,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:15,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:16,Understory,0,1,0,0,0,NA
+Aphias libythea,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:16,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:17,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:20,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:24,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:26,Understory,2,0,0,0,0,NA
+Aphias libythea,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:27,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:28,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:29,Understory,1,0,0,0,0,NA
+Junonia atlites ,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:31,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:36,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:37,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:40,Palm Frond,0,1,0,0,0,NA
+Hypolimnas bolina,NA,TS-SW-7,Cloudy,32.2,15/04/2022,13:41,Understory,1,0,0,0,0,NA
+Doleschallia bisaltide,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:27,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:28,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:29,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:31,Fern,0,1,0,0,0,NA
+Amanthusia phidippus,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:34,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:36,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:37,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:48,Palm Tree,0,1,0,0,0,NA
+Junonia atlites ,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:38,Palm Frond,0,1,0,0,0,NA
+Elymnias hypermestra,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:53,Palm Frond,0,1,0,0,0,NA
+Junonia orithya,NA,TS-SW-7,Sunny,33.4,16/04/2022,13:53,Understory,0,0,1,0,0,NA
+Amanthusia phidippus,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:30,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:32,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:34,Palm Tree,0,1,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:36,Palm Tree,0,1,0,0,0,NA
+Leptosia nina,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:37,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:38,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:39,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:43,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:43,Palm Frond,0,1,0,0,0,NA
+Eurema hecabe,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:45,Palm Frond,1,0,0,0,0,NA
+Leptosia nina,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:46,Palm Frond,1,0,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:48,Palm Tree,0,2,0,0,0,NA
+Leptosia nina,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:49,Fern,0,1,0,0,0,NA
+Amanthusia phidippus,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:50,Palm Frond,0,1,0,0,0,NA
+Elymnias hypermestra,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:50,Understory,0,0,0,0,1,Melastoma malabathricum
+Yphtima baldus,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:54,Understory,0,0,0,0,1,Ageratum conyzoides
+Elymnias hypermestra,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:55,Understory,0,0,0,0,1,Melastoma malabathricum
+Elymnias hypermestra,NA,KB-NM-10,Cloudy,28.8,11/04/2022,10:59,Understory,0,0,0,0,1,Melastoma malabathricum
+Euploea mulciber,NA,KB-NM-10,Cloudy,28.8,11/04/2022,11:06,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,KB-NM-10,Cloudy,28.8,12/04/2022,11:11,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:35,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:35,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:38,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:40,Palm Frond ,0,1,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:42,Palm Frond,0,1,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:44,Palm Frond,0,1,0,0,0,NA
+Eurema hecabe,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:46,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:49,Palm Frond,0,1,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:50,Palm Frond Cut,0,1,0,0,0,NA
+Leptosia nina,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:51,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:52,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:53,Understory,1,1,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:54,Palm Frond Cut,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:54,Palm Frond Cut,0,1,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:55,Understory,0,0,1,0,0,NA
+Amanthusia phidippus,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:56,Understory,1,0,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,11:58,Palm Tree,0,1,0,0,0,NA
+Sycanus dichotomus,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:00,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:02,Fern,0,1,0,0,0,NA
+Amanthusia phidippus,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:03,Understory,0,1,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:04,Fern,0,1,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:05,Palm Frond Cut,0,1,0,0,0,NA
+Eurema hecabe,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:05,Understory,0,1,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:05,Palm Frond,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:05,Palm Frond,0,1,0,0,0,NA
+Gasteracantha sp.,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:09,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,KB-NM-10,Sunny,30.3,12/04/2022,12:10,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:09,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:11,Understory,1,0,0,2,0,NA
+Cosmolestes picticeps,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:12,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:13,Understory,1,0,0,0,0,NA
+Sycanus dichotomus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:13,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:15,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:16,Understory,1,0,0,0,0,NA
+Gasteracantha sp.,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:16,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:17,Palm Tree,0,1,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:19,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:21,Understory,0,1,0,0,0,NA
+Aphias libythea,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:22,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:24,Fern,2,0,0,0,0,NA
+Eurema hecabe,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:24,Fern,1,0,0,0,0,NA
+Gasteracantha sp.,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:25,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:26,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:27,Fern,0,0,1,0,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:27,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:29,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:29,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:30,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:31,Understory,0,0,0,2,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:31,Fern,1,0,0,0,0,NA
+Amanthusia phidippus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:33,Palm Frond,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:35,Understory,3,0,0,0,0,NA
+Gasteracantha sp.,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:36,Understory,0,1,0,0,0,NA
+Sycanus dichotomus,NA,CD-NM-9,Cloudy,32.4,11/04/2022,13:41,Understory,0,1,0,0,0,NA
+Leptosia nina,NA,CD-NM-9,Sunny,31,12/04/2022,13:09,Palm Frond,1,0,0,0,0,NA
+Amanthusia phidippus,NA,CD-NM-9,Sunny,31,12/04/2022,13:11,Palm Frond,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,CD-NM-9,Sunny,31,12/04/2022,13:11,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,CD-NM-9,Sunny,31,12/04/2022,13:12,Understory,0,1,0,0,0,NA
+Gasteracantha sp.,NA,CD-NM-9,Sunny,31,12/04/2022,13:12,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Sunny,31,12/04/2022,13:14,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,CD-NM-9,Sunny,31,12/04/2022,13:15,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,CD-NM-9,Sunny,31,12/04/2022,13:16,Understory,0,1,0,0,0,NA
+Nephila pilipes,NA,CD-NM-9,Sunny,31,12/04/2022,13:17,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,CD-NM-9,Sunny,31,12/04/2022,13:17,Understory,1,0,0,0,0,NA
+Sycanus dichotomus,NA,CD-NM-9,Sunny,31,12/04/2022,13:18,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,CD-NM-9,Sunny,31,12/04/2022,13:19,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,CD-NM-9,Sunny,31,12/04/2022,13:20,Palm Frond,0,1,0,0,0,NA
+Sycanus dichotomus,NA,CD-NM-9,Sunny,31,12/04/2022,13:21,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Sunny,31,12/04/2022,13:23,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Sunny,31,12/04/2022,13:25,Understory,1,1,0,0,0,NA
+Amanthusia phidippus,NA,CD-NM-9,Sunny,31,12/04/2022,13:25,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,CD-NM-9,Sunny,31,12/04/2022,13:27,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Sunny,31,12/04/2022,13:29,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,CD-NM-9,Sunny,31,12/04/2022,13:29,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Sunny,31,12/04/2022,13:30,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,CD-NM-9,Sunny,31,12/04/2022,13:31,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,CD-NM-9,Sunny,31,12/04/2022,13:31,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,CD-NM-9,Sunny,31,12/04/2022,13:32,Understory,1,0,0,0,0,NA
+Junonia orithya,NA,CD-NM-9,Sunny,31,12/04/2022,13:34,Understory,1,0,0,0,0,NA
+Ideopsis vulgaris,NA,CD-NM-9,Sunny,31,12/04/2022,13:38,Understory,1,0,0,0,0,NA
+Euploea mulciber,NA,CD-NM-9,Sunny,31,12/04/2022,13:38,Understory,1,0,0,0,0,NA
+sp.indasis lohita,NA,CD-NM-9,Sunny,31,12/04/2022,13:40,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:22,Fern,1,0,0,0,0,NA
+Eurema hecabe,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:22,Fern,1,0,0,0,0,NA
+Eurema hecabe,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:22,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:24,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:24,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:24,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:24,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:24,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:25,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:25,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:26,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:27,Understory,1,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:29,Fern,1,1,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:30,Fern,0,1,0,0,0,NA
+Amanthusia phidippus,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:31,Fern,1,0,0,0,0,NA
+Aphias libythea,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:33,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:33,Fern,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:35,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:37,Fern,0,3,0,0,0,NA
+Hypolimnas bolina,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:39,Fern,1,0,0,0,0,NA
+Aphias libythea,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:39,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:39,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:39,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:40,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:41,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:43,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:43,Fern,0,1,0,0,0,NA
+Junonia atlites ,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:47,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:47,Understory,0,1,0,0,0,NA
+Hypolimnas bolina,NA,KA-NM-14,Sunny,31.4,18/05/2022,10:51,Fern,1,0,0,0,0,NA
+Hypolimnas bolina,NA,KA-NM-14,Cloudy,30,19/05/2022,10:42,Palm Frond,0,0,0,2,0,NA
+Aphias libythea,NA,KA-NM-14,Cloudy,30,19/05/2022,10:43,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,KA-NM-14,Cloudy,30,19/05/2022,10:43,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Cloudy,30,19/05/2022,10:45,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Cloudy,30,19/05/2022,10:46,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Cloudy,30,19/05/2022,10:46,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Cloudy,30,19/05/2022,10:47,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Cloudy,30,19/05/2022,10:48,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Cloudy,30,19/05/2022,10:50,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Cloudy,30,19/05/2022,10:51,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Cloudy,30,19/05/2022,10:51,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Cloudy,30,19/05/2022,10:52,Fern,0,1,0,0,0,NA
+Leptosia nina,NA,KA-NM-14,Cloudy,30,19/05/2022,10:53,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KA-NM-14,Cloudy,30,19/05/2022,10:53,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KA-NM-14,Cloudy,30,19/05/2022,10:53,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:45,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:46,Fern,1,0,0,0,0,NA
+Hypolimnas bolina,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:46,Fern,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:46,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:47,Understory,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:49,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:50,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:50,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:52,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:54,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:54,Understory,0,3,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:54,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:55,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:57,Fern,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:57,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:58,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,13:59,Fern,0,1,0,0,0,NA
+Yphtima baldus,NA,PB-SW-10,Sunny,34.3,27/05/2022,14:00,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-10,Sunny,34.3,27/05/2022,14:03,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Sunny,34.3,27/05/2022,14:04,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-10,Sunny,34.3,27/05/2022,14:07,Palm Frond,0,1,0,0,0,NA
+Pandita sinope,NA,PB-SW-10,Sunny,34.3,27/05/2022,14:10,Understory,1,0,0,0,0,NA
+Hypolimnas bolina,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:40,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:41,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:43,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:44,Fern,0,2,0,0,0,NA
+Tetragnathid sp.,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:45,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:47,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:48,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:49,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:52,Fern,1,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:53,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:58,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:58,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-10,Cloudy,32.7,28/05/2022,13:59,Understory,1,2,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-10,Cloudy,32.7,28/05/2022,14:01,Palm Frond,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-10,Cloudy,32.7,28/05/2022,14:04,Fern,1,0,0,0,0,NA
+Aphias libythea,NA,PB-SW-10,Cloudy,32.7,28/05/2022,14:05,Fern,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-6,Sunny,33,27/05/2022,10:32,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-6,Sunny,33,27/05/2022,10:33,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-6,Sunny,33,27/05/2022,10:34,Understory,1,0,0,0,0,NA
+Gasteracantha sp.,NA,PB-SW-6,Sunny,33,27/05/2022,10:37,Palm Tree,0,1,0,0,0,NA
+Yphtima baldus,NA,PB-SW-6,Sunny,33,27/05/2022,10:57,Understory,1,0,0,0,0,NA
+Pandita sinope,NA,PB-SW-6,Sunny,33,27/05/2022,11:00,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-6,Sunny,33,27/05/2022,11:02,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-6,Sunny,33,27/05/2022,11:04,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-6,Sunny,33,27/05/2022,11:06,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,PB-SW-6,Sunny,33,27/05/2022,11:11,Understory,1,0,0,0,0,NA
+Pandita sinope,NA,PB-SW-6,Sunny,31,28/05/2022,10:39,Palm Frond,0,0,1,0,0,NA
+Aphias libythea,NA,PB-SW-6,Sunny,31,28/05/2022,10:42,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-6,Sunny,31,28/05/2022,10:43,Fern,1,0,0,0,0,NA
+Aphias libythea,NA,PB-SW-6,Sunny,31,28/05/2022,10:43,Palm Tree,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-6,Sunny,31,28/05/2022,10:45,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-6,Sunny,31,28/05/2022,10:47,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-6,Sunny,31,28/05/2022,10:49,Fern,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-6,Sunny,31,28/05/2022,10:51,Understory,1,0,0,0,0,NA
+Junonia orithya,NA,PB-SW-6,Sunny,31,28/05/2022,10:51,Understory,0,0,1,0,0,NA
+Orsotriaena medus,NA,PB-SW-6,Sunny,31,28/05/2022,10:52,Understory,0,1,0,0,0,NA
+Spindasis lohita,NA,PB-SW-6,Sunny,31,28/05/2022,10:52,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:19,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:21,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:21,Palm Frond,0,1,0,0,0,NA
+Sycanus dichotomus,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:24,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:25,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:26,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:27,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:31,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:31,Palm Frond,1,0,0,0,0,NA
+Gasteracantha sp.,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:32,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:33,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:34,Palm Frond,0,1,0,0,0,NA
+Junonia atlites ,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:34,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:36,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:37,Fern,1,0,0,0,0,NA
+Junonia atlites ,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:37,Understory,0,0,1,0,0,NA
+Leptosia nina,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:40,Understory,1,0,0,0,0,NA
+Gasteracantha sp.,NA,KM-FM-2,Sunny,30.7,30/05/2022,10:40,Palm Frond,0,1,0,0,0,NA
+Tetragnathid sp.,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:36,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:40,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:41,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:42,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:45,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:45,Palm Frond,1,0,0,0,0,NA
+Sycanus dichotomus,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:46,Palm Frond,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:48,Understory,2,0,0,0,0,NA
+Sycanus dichotomus,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:49,Palm Frond ,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:51,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:57,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,KM-FM-2,Cloudy,30.9,31/05/2022,10:57,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,KM-FM-7,Sunny,33,30/05/2022,13:10,Understory,0,2,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33,30/05/2022,13:12,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,KM-FM-7,Sunny,33,30/05/2022,13:13,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33,30/05/2022,13:15,Fern,0,2,0,0,0,NA
+Nephila pilipes,NA,KM-FM-7,Sunny,33,30/05/2022,13:18,Fern,0,1,0,0,0,NA
+Leptosia nina,NA,KM-FM-7,Sunny,33,30/05/2022,13:19,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,KM-FM-7,Sunny,33,30/05/2022,13:20,Understory,1,0,0,0,0,NA
+Gasteracantha sp.,NA,KM-FM-7,Sunny,33,30/05/2022,13:22,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33,30/05/2022,13:22,Understory,0,1,0,0,0,NA
+Gasteracantha sp.,NA,KM-FM-7,Sunny,33,30/05/2022,13:23,Palm Frond Cut,0,2,0,0,0,NA
+Elymnias hypermestra,NA,KM-FM-7,Sunny,33,30/05/2022,13:26,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,KM-FM-7,Sunny,33,30/05/2022,13:28,Understory,1,0,0,0,0,NA
+Hypolimnas bolina,NA,KM-FM-7,Sunny,33,30/05/2022,13:32,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:40,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:41,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:44,Fern,0,2,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:45,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:48,Fern,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:49,Understory,1,0,0,0,0,NA
+Gasteracantha sp.,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:50,Understory,0,1,0,0,0,NA
+Aphias libythea,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:58,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,KM-FM-7,Sunny,33.3,31/05/2022,13:59,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,KM-FM-7,Sunny,33.3,31/05/2022,14:00,Understory,1,0,0,0,0,NA
+sp.indasis lohita,NA,KM-FM-7,Sunny,33.3,31/05/2022,14:00,Understory,0,1,0,0,0,NA
+Orsotriaena medus,NA,KM-FM-7,Sunny,33.3,31/05/2022,14:03,Fern,0,1,0,0,0,NA
+Mycalesis sp.,NA,KM-FM-7,Sunny,33.3,31/05/2022,14:05,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:38,Fern,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:39,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:39,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:40,Fern,0,1,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:41,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:41,Fern,0,1,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:42,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:42,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:42,Palm Frond,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:43,Fern,0,1,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:46,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:47,Fern,1,0,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:48,Fern,0,1,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:49,Fern,0,1,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:51,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:51,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-11,Sunny,31.1,22/04/2022,11:52,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-11,Sunny,32,23/04/2022,11:37,Palm Frond,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:39,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-11,Sunny,32,23/04/2022,11:39,Understory,0,2,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:40,Fern,0,1,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:42,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:43,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-11,Sunny,32,23/04/2022,11:45,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:45,Fern,0,1,0,0,0,NA
+Amanthusia phidippus,NA,PTP-FM-11,Sunny,32,23/04/2022,11:46,Palm Frond,1,0,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:47,Fern,0,2,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:49,Fern,0,2,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-11,Sunny,32,23/04/2022,11:50,Understory,0,1,0,0,0,NA
+Junonia orithya,NA,PTP-FM-11,Sunny,32,23/04/2022,11:50,Understory,0,0,1,0,0,NA
+Junonia atlites ,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:30,Understory,0,1,0,0,0,NA
+Mycalesis sp.,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:32,Understory,0,1,0,0,0,NA
+Mycalesis sp.,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:33,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:33,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:34,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:35,Understory,1,0,0,0,0,NA
+Junonia atlites ,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:37,Palm Frond,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:37,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:38,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:38,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:39,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:39,Understory,0,1,0,0,0,NA
+Pandita sinope,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:43,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:45,Understory,1,0,0,0,0,NA
+Acraeae violae ,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:48,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:48,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:52,Understory,1,1,0,0,0,NA
+Junonia atlites ,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:55,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Cloudy,31.2,18/04/2022,10:56,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-12,Cloudy,31.2,18/04/2022,11:00,Understory,0,1,0,0,0,NA
+Aphias libythea,NA,PB-SW-12,Sunny,33,19/04/2022,10:55,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,PB-SW-12,Sunny,33,19/04/2022,10:58,Understory,1,0,0,0,0,NA
+Acraeae violae ,NA,PB-SW-12,Sunny,33,19/04/2022,10:58,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-12,Sunny,33,19/04/2022,10:59,Understory,0,1,0,0,0,NA
+Mycalesis sp.,NA,PB-SW-12,Sunny,33,19/04/2022,11:00,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-12,Sunny,33,19/04/2022,11:02,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,PB-SW-12,Sunny,33,19/04/2022,11:06,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Sunny,33,19/04/2022,11:08,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Sunny,33,19/04/2022,11:13,Understory,1,0,0,0,0,NA
+Acraeae violae ,NA,PB-SW-12,Sunny,33,19/04/2022,11:15,Understory,1,0,0,0,0,NA
+Neptis leucoporos cresina,NA,PB-SW-12,Sunny,33,19/04/2022,11:16,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Sunny,33,19/04/2022,11:18,Understory,2,0,0,0,0,NA
+Eurema hecabe,NA,PB-SW-12,Sunny,33,19/04/2022,11:19,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PB-SW-12,Sunny,33,19/04/2022,11:21,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,PB-SW-12,Sunny,33,19/04/2022,11:21,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-12,Sunny,33,19/04/2022,11:21,Understory,1,0,0,0,0,NA
+Doleschallia bisaltide,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:15,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:17,Fern,1,0,0,1,0,NA
+Eurema hecabe,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:18,Fern,1,0,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:20,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:21,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:28,Fern,0,2,0,0,0,NA
+Nephila pilipes,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:29,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-14,Cloudy,32,20/04/2022,10:29,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:34,Palm Frond,0,1,0,0,0,NA
+Doleschallia bisaltide,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:36,Palm Frond,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:36,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:38,Palm Frond Cut,0,1,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:38,Palm Frond Cut,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:39,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:40,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:42,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:44,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:45,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:46,Palm Tree,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:46,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:48,Palm Tree,1,0,0,0,0,NA
+Gasteracantha sp.,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:47,Fern,0,1,0,0,0,NA
+Acraeae violae ,NA,PTP-FM-14,Cloudy,27.5,21/04/2022,10:51,Palm Tree,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-14,Cloudy,27.5,21/05/2022,10:56,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-14,Cloudy,27.5,21/05/2022,10:59,Fern,1,0,0,0,0,NA
+Gasteracantha sp.p,NA,PTP-FM-14,Cloudy,27.5,21/05/2022,11:06,Palm Tree,0,1,0,0,0,NA
+Leptosia nina,NA,PTP-FM-14,Cloudy,27.5,21/05/2022,11:10,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-11,Sunny,32,24/05/2022,11:52,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-11,Sunny,32,24/05/2022,11:59,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,PB-SW-11,Sunny,32,24/05/2022,12:05,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,PB-SW-11,Sunny,32,24/05/2022,12:05,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PB-SW-11,Sunny,32,24/05/2022,12:08,Understory,0,1,0,0,0,NA
+Gasteracantha sp.,NA,PB-SW-11,Sunny,32,24/05/2022,12:09,Palm Tree,0,1,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-11,Sunny,32,24/05/2022,12:10,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-11,Sunny,32,24/05/2022,12:13,Palm Tree,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PB-SW-11,Sunny,32,25/05/2022,12:15,Understory,0,1,0,0,0,NA
+Ideopsis vulgaris,NA,PB-SW-11,Sunny,32,25/05/2022,12:18,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-11,Sunny,32,25/05/2022,12:18,Palm Frond,1,0,0,0,0,NA
+Opadometa sp.,NA,PB-SW-11,Sunny,32,25/05/2022,12:19,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-11,Sunny,32,25/05/2022,12:22,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:01,Palm Frond,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:02,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:04,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:05,Palm Frond,1,0,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:06,Palm Tree,0,1,0,0,0,NA
+Nephila pilipes,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:06,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:07,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:07,Palm Tree,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:07,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:08,Understory,0,0,0,2,0,NA
+Leptosia nina,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:09,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:10,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:11,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:12,Palm Frond,0,1,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:15,Palm Frond,1,0,0,0,0,NA
+Gasteracantha sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:18,Fern,0,1,0,0,0,NA
+Leptosia nina,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:20,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:21,Fern,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:21,Palm Frond,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:21,Theobroma Cacao,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:22,Fern,0,1,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:24,Understory,0,1,0,0,0,NA
+Elymnias hypermestra,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:24,Understory,0,0,0,2,0,NA
+Cosmolestes picticeps,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:26,Fern,2,0,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:28,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:29,Fern,0,2,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:29,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:30,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:31,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:34,Fern,0,3,0,0,0,NA
+Opadometa sp.,NA,PB-SW-13,Sunny,30.8,24/05/2022,10:35,Palm Frond ,0,1,0,0,0,NA
+Leptosia nina,NA,PB-SW-13,Sunny,26.3,25/05/2022,10:35,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-13,Sunny,26.3,25/05/2022,10:37,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,PB-SW-13,Sunny,26.3,25/05/2022,10:45,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,PTP-FM-10,Sunny,30,22/04/2022,13:12,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,PTP-FM-10,Sunny,30,22/04/2022,13:15,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,PTP-FM-10,Sunny,30,22/04/2022,13:20,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-10,Sunny,30,22/04/2022,13:21,Fern,0,1,0,0,0,NA
+Amanthusia phidippus,NA,PTP-FM-10,Sunny,30,22/04/2022,13:22,Fern,0,1,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-10,Sunny,30,22/04/2022,13:22,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-10,Sunny,32,23/04/2022,13:48,Understory,1,0,0,2,0,NA
+Yphtima baldus,NA,PTP-FM-10,Sunny,32,23/04/2022,13:49,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,PTP-FM-10,Sunny,32,23/04/2022,13:50,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-10,Sunny,32,23/04/2022,13:51,Understory,1,0,0,0,0,NA
+Nephila pilipes,NA,PTP-FM-10,Sunny,32,23/04/2022,13:51,Palm Frond,0,1,0,0,0,NA
+Ancistroides nigrita,NA,PTP-FM-10,Sunny,32,23/04/2022,13:55,Understory,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-10,Sunny,32,23/04/2022,13:56,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-10,Sunny,32,23/04/2022,13:57,Palm Frond Cut,0,1,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-10,Sunny,32,23/04/2022,13:58,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-10,Sunny,32,23/04/2022,13:58,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-10,Sunny,32,23/04/2022,13:59,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-10,Sunny,32,23/04/2022,13:59,Understory,1,0,0,0,0,NA
+Acraeae violae ,NA,PTP-FM-10,Sunny,32,23/04/2022,14:00,Palm Frond,1,0,0,0,0,NA
+Eurema hecabe,NA,PTP-FM-10,Sunny,32,23/04/2022,14:00,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-10,Sunny,32,23/04/2022,14:01,Fern,1,0,0,0,0,NA
+Sycanus dichotomus,NA,PTP-FM-10,Sunny,32,23/04/2022,14:02,Fern,1,0,0,0,0,NA
+Sycanus dichotomus,NA,PTP-FM-10,Sunny,32,23/04/2022,14:02,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-10,Sunny,32,23/04/2022,14:02,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-10,Sunny,32,23/04/2022,14:02,Fern,2,0,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-10,Sunny,32,23/04/2022,14:06,Understory,1,1,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-8,Sunny,31,20/04/2022,13:02,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-8,Sunny,31,20/04/2022,13:04,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-8,Sunny,31,20/04/2022,13:05,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,20/04/2022,13:10,Fern,1,0,0,0,0,NA
+Eurema hecabe,NA,PTP-FM-8,Sunny,31,20/04/2022,13:14,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-8,Sunny,31,20/04/2022,13:18,Palm Frond,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,20/04/2022,13:23,Fern,1,0,0,0,0,NA
+Aphias libythea,NA,PTP-FM-8,Sunny,31,20/04/2022,13:27,Understory,1,0,0,0,0,NA
+Hypolimnas bolina,NA,PTP-FM-8,Sunny,31,20/04/2022,13:30,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,PTP-FM-8,Sunny,31,20/04/2022,13:32,Palm Frond,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-8,Sunny,31,20/04/2022,13:33,Fern,0,1,0,0,0,NA
+Eurema hecabe,NA,PTP-FM-8,Sunny,31,20/04/2022,13:35,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,PTP-FM-8,Sunny,31,20/04/2022,13:38,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-8,Sunny,31,21/04/2022,13:21,Palm Frond,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-8,Sunny,31,21/04/2022,13:24,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:25,Palm Frond,0,2,0,0,0,NA
+Amanthusia phidippus,NA,PTP-FM-8,Sunny,31,21/04/2022,13:26,Palm Tree,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:26,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:28,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:30,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:31,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:32,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,PTP-FM-8,Sunny,31,21/04/2022,13:35,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,PTP-FM-8,Sunny,31,21/04/2022,13:37,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-8,Sunny,31,21/04/2022,13:39,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:39,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:40,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-8,Sunny,31,21/04/2022,13:41,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-8,Sunny,31,21/04/2022,13:42,Palm Tree,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:43,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:45,Palm Frond,1,0,0,0,0,NA
+Opadometa sp.,NA,PTP-FM-8,Sunny,31,21/04/2022,13:45,Palm Frond,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:46,Fern,1,0,0,0,0,NA
+Elymnias hypermestra,NA,PTP-FM-8,Sunny,31,21/04/2022,13:46,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:49,Palm Frond,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,PTP-FM-8,Sunny,31,21/04/2022,13:50,Fern,1,0,0,0,0,NA
+Leptosia nina,NA,PTP-FM-8,Sunny,31,21/04/2022,13:53,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:10,Fern,1,1,0,0,0,NA
+Eurema hecabe,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:12,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:14,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:15,Fern,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:16,Fern,0,2,0,0,0,NA
+Opadometa sp.,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:18,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:20,Fern,0,2,0,0,0,NA
+Aphias libythea,NA,SL-NM-13,Cloudy,29.6,16/05/2022,13:24,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,32,17/05/2022,13:20,Fern,1,2,0,0,0,NA
+Yphtima baldus,NA,SL-NM-13,Cloudy,32,17/05/2022,13:22,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,32,17/05/2022,13:24,Fern,1,0,0,0,0,NA
+Leptosia nina,NA,SL-NM-13,Cloudy,32,17/05/2022,13:27,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,32,17/05/2022,13:28,Fern,1,0,0,0,0,NA
+Mycalesis sp.,NA,SL-NM-13,Cloudy,32,17/05/2022,13:30,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,SL-NM-13,Cloudy,32,17/05/2022,13:31,Fern,0,1,0,0,0,NA
+Yphtima baldus,NA,SL-NM-13,Cloudy,32,17/05/2022,13:32,Fern,1,0,0,0,0,NA
+Tetragnathid sp.,NA,SL-NM-13,Cloudy,32,17/05/2022,13:34,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SL-NM-13,Cloudy,32,17/05/2022,13:37,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SL-NM-13,Cloudy,32,17/05/2022,13:38,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-13,Cloudy,32,17/05/2022,13:39,Fern,1,0,0,0,0,NA
+Yphtima baldus,NA,SL-NM-13,Cloudy,32,17/05/2022,13:40,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,SL-NM-13,Cloudy,32,17/05/2022,13:47,Fern,0,1,0,0,0,NA
+Leptosia nina,NA,SL-NM-13,Cloudy,32,17/05/2022,13:49,Understory,1,0,0,0,0,NA
+Yphtima baldus,NA,SL-NM-13,Cloudy,32,17/05/2022,13:51,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,SL-NM-13,Cloudy,32,17/05/2022,13:52,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:05,Understory,0,0,0,2,0,NA
+Eurema hecabe,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:06,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:06,Understory,1,0,0,0,0,NA
+Junonia atlites ,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:07,Understory,1,0,0,0,0,NA
+Hypolimnas bolina,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:08,Understory,1,0,0,0,0,NA
+Elymnias hypermestra,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:09,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:10,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:13,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:14,Understory,1,0,0,0,0,NA
+Aphias libythea,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:15,Understory,1,0,0,0,0,NA
+Sycanus dichotomus,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:15,Palm Frond,0,1,0,0,0,NA
+Yphtima baldus,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:16,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:16,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:20,Fern,0,1,0,0,0,NA
+Nephila pilipes,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:20,Palm Frond,0,1,0,0,0,NA
+Eurema hecabe,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:20,Understory,0,0,0,2,0,NA
+Hypolimnas bolina,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:21,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:23,Understory,0,1,0,0,0,NA
+Yphtima baldus,NA,SL-NM-12,Sunny,34.2,18/05/2022,13:24,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:04,Understory,1,0,0,0,0,NA
+Leptosia nina,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:05,Understory,1,0,0,0,0,NA
+Tetragnathid sp.,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:05,Understory,0,1,0,0,0,NA
+Amanthusia phidippus,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:06,Palm Frond ,1,0,0,0,0,NA
+Sycanus dichotomus,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:06,Understory,0,1,0,0,0,NA
+Aphias libythea,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:08,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:08,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:10,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:11,Understory,1,0,0,0,0,NA
+Eurema hecabe,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:12,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:13,Understory,0,1,0,0,0,NA
+Opadometa sp.,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:14,Understory,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:15,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:16,Fern,1,0,0,0,0,NA
+Ancistroides nigrita,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:18,Understory,0,1,0,0,0,NA
+Tetragnathid sp.,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:18,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:19,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:20,Fern,1,0,0,0,0,NA
+Opadometa sp.,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:24,Understory,0,1,0,0,0,NA
+Eurema hecabe,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:25,Understory,0,0,0,2,0,NA
+Yphtima baldus,NA,SL-NM-12,Cloudy,30.2,19/05/2022,13:27,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:20,Palm Frond,0,1,0,0,0,NA
+Elymnias hypermestra,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:23,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:23,Understory,1,0,0,0,0,NA
+Acraeae violae ,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:26,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:27,Understory,1,0,0,0,0,NA
+Hypolimnas bolina,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:29,Palm Frond,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:30,Understory,0,2,0,0,0,NA
+Elymnias hypermestra,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:30,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:31,Fern,0,1,0,0,0,NA
+Aphias libythea,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:31,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:33,Understory,1,1,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:34,Fern,1,0,0,0,0,NA
+Amanthusia phidippus,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:35,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:35,Understory,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:36,Understory,0,1,0,0,0,NA
+Hypolimnas bolina,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:39,Understory,1,0,0,0,0,NA
+Acraeae violae ,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:40,Understory,1,0,0,0,0,NA
+Amanthusia phidippus,NA,LJ-SW-9,Cloudy,33,02/06/2022,10:41,Palm Tree,1,0,0,0,0,NA
+Elymnias hypermestra,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:32,Fern,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:34,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:35,Fern,0,1,0,0,0,NA
+Elymnias hypermestra,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:37,Understory,1,0,0,0,0,NA
+Opadometa sp.,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:39,Palm Frond,0,1,0,0,0,NA
+Elymnias hypermestra,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:40,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:43,Fern,2,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:45,Fern,0,1,0,0,0,NA
+Tetragnathid sp.,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:49,Fern,0,1,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:51,Fern,0,1,0,0,0,NA
+Aphias libythea,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:51,Fern,1,0,0,0,0,NA
+Cosmolestes picticeps,NA,LJ-SW-9,Sunny,32.4,03/06/2022,10:54,Understory,4,0,0,0,0,NA
+Acraeae violae ,NA,LJ-SW-9,Sunny,32.4,03/06/2022,11:00,Understory,1,0,0,0,0,NA
+Junonia orithya,NA,LJ-SW-9,Sunny,32.4,03/06/2022,11:00,Understory,0,0,1,0,0,NA
